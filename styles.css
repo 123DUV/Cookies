@@ -1,14 +1,19 @@
 /* --- ESTILOS BASE --- */
+
 body {
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f9f5f5; /* Crema suave: transmite calidez */
-    color: #3e2723; /* Marrón chocolate: confianza y sabor */
+    background-color: #f9f5f5;
+    /* Crema suave: transmite calidez */
+    color: #3e2723;
+    /* Marrón chocolate: confianza y sabor */
     overflow-x: hidden;
 }
 
+
 /* --- ANIMACIONES --- */
+
 @keyframes entradaSuave {
     from {
         opacity: 0;
@@ -28,24 +33,29 @@ body {
         opacity: 1;
     }
 }
-.text-justify{
-  text-align: justify;
-  text-align-last: center;
+
+.text-justify {
+    text-align: justify;
+    text-align-last: center;
 }
 
+
 /* --- HEADER LARGO (HERO SECTION) --- */
+
 .main-hero {
     animation: entradaSuave 1.2s ease-out;
 }
+
 .hero {
     background: url("img/header.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     width: 100%;
-    aspect-ratio: 3 / 1.2; /* Altura del 70% de la ventana */
-
-    animation: entradaSuave 1.2s ease-out; /* Animación de caída suave */
+    aspect-ratio: 3 / 1.2;
+    /* Altura del 70% de la ventana */
+    animation: entradaSuave 1.2s ease-out;
+    /* Animación de caída suave */
 }
 
 .hero h1 {
@@ -62,10 +72,12 @@ body {
     animation: fundidoTexto 3s ease-in;
 }
 
+
 /* --- CONTENEDOR Y GRID --- */
+
 .container {
     max-width: 1100px;
-    margin: 0px auto 60px; 
+    margin: 0px auto 60px;
     padding: 20px;
     position: relative;
     z-index: 10;
@@ -88,14 +100,14 @@ body {
 }
 
 .card:hover {
-    transform: translateY(-15px); /* Efecto de levitación al pasar el mouse */
+    transform: translateY(-15px);
+    /* Efecto de levitación al pasar el mouse */
 }
 
 .card img {
     width: 100%;
     background-size: cover;
     aspect-ratio: 3/2;
-    
 }
 
 .card-body {
@@ -105,12 +117,15 @@ body {
 .price {
     font-size: 1.8rem;
     font-weight: bold;
-    color: #e67e22; /* Naranja: Estimula el apetito */
+    color: #e67e22;
+    /* Naranja: Estimula el apetito */
     margin: 15px 0;
 }
 
+
 /* --- BOTÓN PSICOLÓGICO --- */
-.btn-all{
+
+.btn-all {
     /* Verde: Acción positiva y frescura */
     color: black;
     background-color: #4e0017;
@@ -125,12 +140,13 @@ body {
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(78, 0, 23, 1);
 }
-.btn-all-hero{
-  font-size: 2.2vw;
-  padding: 1vw 2vw;
 
+.btn-all-hero {
+    font-size: 2.2vw;
+    padding: 1vw 2vw;
 }
-.btn-plus-min{
+
+.btn-plus-min {
     /* Verde: Acción positiva y frescura */
     color: white;
     background-color: #4e0017;
@@ -145,17 +161,20 @@ body {
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(78, 0, 23, 1);
 }
-.btn-plus-min:hover{
-  background-color: #cbcbcb;
-  color: black;
-  transform: scale(1.05);
-}
 
+.btn-plus-min:hover {
+    background-color: #cbcbcb;
+    color: black;
+    transform: scale(1.05);
+}
 
 .btn:hover {
     transform: scale(1.05);
 }
+
+
 /* Contenedor del botón */
+
 .btn-flotante-container {
     position: fixed;
     bottom: 30px;
@@ -167,7 +186,9 @@ body {
     cursor: pointer;
 }
 
+
 /* El botón circular/alargado */
+
 .btn-whatsapp-float {
     background-color: #cdacb7;
     color: white;
@@ -189,7 +210,9 @@ body {
     background-color: #cdacb7;
 }
 
+
 /* Badge del contador (el numerito rojo) */
+
 .badge-flotante {
     background-color: #4e0017;
     color: white;
@@ -208,7 +231,9 @@ body {
     z-index: 1000;
 }
 
+
 /* Animación sutil */
+
 @keyframes bounce {
     0%,
     20%,
@@ -225,18 +250,18 @@ body {
     }
 }
 
+
 /* En celulares pequeños, ocultar el texto y dejar solo el icono si prefieres */
+
 @media (max-width: 480px) {
     .texto-boton {
         display: none;
     }
     .btn-whatsapp-float {
-      
         border-radius: 50%;
         padding: 15px 20px;
     }
 }
-
 
 footer {
     background: #f9f5f5;
@@ -244,17 +269,19 @@ footer {
     text-align: center;
     padding: 60px 20px;
 }
+
 footer p {
-  font-size: 2vw;
-  
+    font-size: 2vw;
 }
-.fuente-bodoni{
-  font-family: 'Bodoni moda', serif;
-  font-style: italic;
-  font-weight: 700;
+
+.fuente-bodoni {
+    font-family: 'Bodoni moda', serif;
+    font-style: italic;
+    font-weight: 700;
 }
-@media(max-width: 768px){
-  footer p {
-  font-size: 0.8rem;
-}
+
+@media(max-width: 768px) {
+    footer p {
+        font-size: 0.8rem;
+    }
 }
